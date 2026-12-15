@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ngọc Linh Health&amp;Beauty · Dinh dưỡng Nutrilite &amp; Chăm sóc sức khỏe chủ động</title>
+  <meta name="description" content="Ngọc Linh Health&amp;Beauty — Đồng hành cùng bạn chăm sóc sức khỏe và sắc đẹp từ gốc với các sản phẩm dinh dưỡng thực vật Nutrilite™ và BodyKey chính hãng Amway Việt Nam.">
+  <meta name="theme-color" content="#F7F4F2">
+  <meta property="og:title" content="Ngọc Linh Health&amp;Beauty · Dinh dưỡng Nutrilite &amp; Sắc đẹp từ gốc">
+  <meta property="og:description" content="Thực phẩm bảo vệ sức khỏe Nutrilite™ và giải pháp quản lý cân nặng BodyKey chính hãng, tư vấn 1-1 cá nhân hóa cùng Ngọc Linh.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E9D3D3' stroke='%2345403E' stroke-width='3'/%3E%3Cpath d='M32 14c-8 7-12 15-10 23 2 6 7 10 10 12 3-2 8-6 10-12 2-8-2-16-10-23z' fill='%2345403E'/%3E%3Cpath d='M32 18v28' stroke='%23E9D3D3' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Playfair+Display:ital,wght@0,500..700;1,500..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Top Announcement Marquee Bar -->
+    <div class="sale-bar" id="sale-bar">
+      <div class="sale-run">
+        <div class="sale-track">
+          <div class="sale-set">
+            <a class="sale-item" href="#chon-nhu-cau">
+              <span class="sale-tag">Gợi ý tháng này</span>
+              <span>Bộ Nền Tảng Sống Khỏe (Protein + Double X + Omega-3) · Tư vấn lịch uống 1-1</span>
+            </a>
+            <span class="sale-sep" aria-hidden="true">✦</span>
+            <a class="sale-item" href="#san-pham">
+              <span class="sale-tag">Chính hãng 100%</span>
+              <span>Nutrilite™ &amp; BodyKey by Nutrilite từ Amway Việt Nam · Miễn phí ship từ 1.500.000₫</span>
+            </a>
+            <span class="sale-sep" aria-hidden="true">✦</span>
+          </div>
+          <div class="sale-set" aria-hidden="true">
+            <a class="sale-item" href="#chon-nhu-cau" tabindex="-1">
+              <span class="sale-tag">Gợi ý tháng này</span>
+              <span>Bộ Nền Tảng Sống Khỏe (Protein + Double X + Omega-3) · Tư vấn lịch uống 1-1</span>
+            </a>
+            <span class="sale-sep">✦</span>
+            <a class="sale-item" href="#san-pham" tabindex="-1">
+              <span class="sale-tag">Chính hãng 100%</span>
+              <span>Nutrilite™ &amp; BodyKey by Nutrilite từ Amway Việt Nam · Miễn phí ship từ 1.500.000₫</span>
+            </a>
+            <span class="sale-sep">✦</span>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="sale-close" id="close-sale-bar" aria-label="Đóng thanh thông báo">×</button>
+    </div>
+
+    <!-- Sticky Translucent Navbar -->
+    <nav class="bar" aria-label="Điều hướng chính">
+      <a href="#dau-trang" class="barlogo">
+        <span class="barlogo-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#45403E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3C7.5 7.5 6 12 7.5 16.5C8.5 19 10.5 20.5 12 21.5C13.5 20.5 15.5 19 16.5 16.5C18 12 16.5 7.5 12 3Z" fill="#45403E" fill-opacity="0.14"/>
+            <path d="M12 6v14"/>
+            <path d="M12 13l3-2.5"/>
+            <path d="M12 15.5l-3-2.5"/>
+          </svg>
+        </span>
+        <span class="barlogo-text">
+          <span class="barlogo-name">Ngọc Linh</span>
+          <span class="barlogo-sub">Health &amp; Beauty</span>
+        </span>
+      </a>
+
+      <div class="bargroup">
+        <a class="barlink" href="#chon-nhu-cau">Gợi ý lộ trình</a>
+        <a class="barlink" href="#lo-trinh">Lộ trình 4 bước</a>
+        <a class="barlink" href="#san-pham">Sản phẩm</a>
+        <a class="barlink" href="#ve-ngoc-linh">Về Ngọc Linh</a>
+        <a class="barlink" href="#hoi-dap">Hỏi đáp</a>
+
+        <button type="button" class="tb-btn" id="open-search-btn" aria-label="Tìm sản phẩm">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M21 21l-4.35-4.35"></path>
+          </svg>
+          <span class="hide-xs">Tìm</span>
+        </button>
+
+        <button type="button" class="btn-pill press" id="open-cart-btn" aria-label="Mở giỏ hàng">
+          <span>Giỏ hàng</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+
+        <a href="#tu-van" class="btn-pill btn-pill--accent press hide-xs">Tư vấn 1-1</a>
+
+        <button
+          type="button"
+          class="menu-toggle press"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-nav-panel"
+          aria-label="Mở menu điều hướng"
+        >
+          <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 17h16"></path>
+          </svg>
+          <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12"></path>
+            <path d="M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile / Tablet Left-to-Right Slide-In Drawer -->
+    <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" aria-hidden="true"></div>
+    <nav id="mobile-nav-panel" class="mobile-nav-panel" aria-hidden="true" aria-label="Menu điều hướng di động">
+      <div class="mobile-nav-head">
+        <div class="barlogo-text">
+          <span class="barlogo-name" style="font-size: 20px">Ngọc Linh</span>
+          <span class="barlogo-sub">Health &amp; Beauty</span>
+        </div>
+        <button type="button" class="dialog-close" id="mobile-menu-close" aria-label="Đóng menu">Đóng</button>
+      </div>
+      <div class="mobile-nav-links">
+        <a class="mobile-nav-link" href="#chon-nhu-cau">Gợi ý lộ trình <span aria-hidden="true">›</span></a>
+        <a class="mobile-nav-link" href="#lo-trinh">Lộ trình 4 bước <span aria-hidden="true">›</span></a>
+        <a class="mobile-nav-link" href="#san-pham">Sản phẩm Nutrilite <span aria-hidden="true">›</span></a>
+        <a class="mobile-nav-link" href="#ve-ngoc-linh">Về Ngọc Linh <span aria-hidden="true">›</span></a>
+        <a class="mobile-nav-link" href="#hoi-dap">Câu hỏi hay gặp <span aria-hidden="true">›</span></a>
+      </div>
+      <div class="mobile-nav-foot">
+        <a class="btn-pill btn-pill--accent press" href="#tu-van" style="width: 100%">Tư vấn 1-1 miễn phí</a>
+        <p style="margin: 12px 0 0; font-size: 14px; color: var(--ink-muted)">Nutrilite™ &amp; BodyKey chính hãng Amway Việt Nam.</p>
+      </div>
+    </nav>
+
+    <main>
+      <!-- Hero Section -->
+      <header id="dau-trang" class="hero">
+        <div class="hero-copy">
+          <div class="hero-eyebrow rise">
+            <span><span aria-hidden="true">✦</span> Nutrilite™ &amp; BodyKey Chính Hãng Amway Việt Nam</span>
+          </div>
+
+          <h1 class="h-display h-hero">
+            <span class="rise" style="display: block">Chăm sóc sức khỏe</span>
+            <span class="rise" style="display: block; animation-delay: 0.12s">&amp; sắc đẹp</span>
+            <span class="rise" style="display: block; animation-delay: 0.24s">
+              <span class="hero-underline">từ gốc rễ
+                <svg viewBox="0 0 220 14" fill="none" aria-hidden="true">
+                  <path d="M3 10C55 3 145 2 217 9" stroke="#8C5F65" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </span>
+            <span class="rise" style="display: block; animation-delay: 0.36s">mỗi ngày.</span>
+          </h1>
+
+          <p class="hero-lead rise" style="animation-delay: 0.48s">
+            Ngọc Linh đồng hành cùng bạn lựa chọn dinh dưỡng thực vật tinh khiết từ Nutrilite, xây dựng thói quen ăn uống cân bằng để cơ thể khỏe từ bên trong và rạng rỡ tự nhiên.
+          </p>
+
+          <div class="hero-actions rise" style="animation-delay: 0.6s">
+            <a href="#chon-nhu-cau" class="btn-pill btn-pill--accent btn-pill--lg press">Tìm giải pháp cho bạn</a>
+            <a href="#san-pham" class="btn-pill btn-pill--lg press">Xem 23 sản phẩm Nutrilite</a>
+          </div>
+        </div>
+
+        <div class="hero-visual rise" style="animation-delay: 0.3s">
+          <img
+            class="hero-arch"
+            src="assets/images/hero-ngoc-linh.jpg"
+            alt="Ngọc Linh — Tư vấn dinh dưỡng và chăm sóc sức khỏe chủ động"
+            width="900"
+            height="1200"
+          >
+          <span class="float-note" aria-hidden="true" style="left: 5%; top: 14%; color: #8C5F65;">✦</span>
+          <span class="float-note" aria-hidden="true" style="right: 6%; top: 22%; color: #45403E; animation-delay: 1.4s;">❋</span>
+          <div class="hero-caption-pill">
+            <strong>Ngọc Linh Health&amp;Beauty</strong><br>
+            <span>Tư vấn thực đơn &amp; lịch dùng vitamin cá nhân hóa miễn phí.</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Section 2: Interactive Recommender ("Bạn đang quan tâm điều gì?") -->
+      <section id="chon-nhu-cau" class="sec-stone">
+        <h2 class="h-display h-section" style="margin-bottom: 24px">Bạn đang quan tâm điều gì?</h2>
+        <div class="pill-row" id="needs-pills" role="group" aria-label="Chọn mục tiêu sức khỏe"></div>
+
+        <div class="rec-card" id="rec-card" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </section>
+
+      <!-- Section 3: 4-Step Daily Wellness Routine + 2-Card Feature -->
+      <section id="lo-trinh" class="sec-white">
+        <h2 class="h-display h-section" style="margin-bottom: 12px">Lộ trình khỏe đẹp, 4 bước</h2>
+        <p style="margin: 0 0 36px; max-width: 38em; color: var(--ink-muted)">
+          Thay vì uống thật nhiều loại một lúc, Ngọc Linh gợi ý bạn đi từng bước nhẹ nhàng để cơ thể hấp thu trọn vẹn và duy trì đều đặn.
+        </p>
+
+        <div id="four-steps-list"></div>
+
+        <h2 class="h-display h-section" style="margin: 72px 0 12px">Giữ dáng hay dưỡng nhan?</h2>
+        <p style="margin: 0 0 36px; max-width: 38em; color: var(--ink-muted)">
+          Hai giải pháp chuyên biệt được chị em yêu thích nhất tại Ngọc Linh Health&amp;Beauty.
+        </p>
+
+        <div class="duo-grid">
+          <article class="duo-card">
+            <div class="p-cat">Quản lý cân nặng khoa học</div>
+            <h3 class="h-display h-card" style="margin: 0">BodyKey by Nutrilite</h3>
+            <p style="margin: 0; color: var(--ink-muted)">
+              Bữa ăn thay thế kiểm soát năng lượng (~200 kcal) đủ đạm, chất xơ và 22 vi chất. 4 hương vị thơm ngon: Sô Cô La, Trà Sữa, Cà Phê, Ngũ Cốc.
+            </p>
+            <div class="p-meta" style="border-top: 0; padding-top: 8px">
+              <span>Hộp 14 gói</span>
+              <span class="p-price">Từ 1.010.000₫</span>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+              <button type="button" class="btn-pill btn-pill--accent press" data-filter-jump="bodykey">Xem dòng BodyKey</button>
+              <button type="button" class="btn-pill press" data-open-product="bodykey-choco">Chi tiết vị Sô Cô La</button>
+            </div>
+          </article>
+
+          <article class="duo-card">
+            <div class="p-cat">Chống oxy hóa &amp; Làm đẹp</div>
+            <h3 class="h-display h-card" style="margin: 0">Combo Sáng Da &amp; Đề Kháng</h3>
+            <p style="margin: 0; color: var(--ink-muted)">
+              Kết hợp Đạm thực vật All Plant Protein, Vitamin C giải phóng kéo dài 8 giờ từ Acerola Cherry và Vitamin E tự nhiên nuôi dưỡng da từ bên trong.
+            </p>
+            <div class="p-meta" style="border-top: 0; padding-top: 8px">
+              <span>Bộ 3 sản phẩm</span>
+              <span class="p-price">1.948.000₫</span>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+              <button type="button" class="btn-pill btn-pill--accent press" id="add-beauty-duo-btn">Thêm bộ vào giỏ</button>
+              <button type="button" class="btn-pill press" data-filter-jump="immunity">Xem nhóm Sắc đẹp</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Full Filterable Product Catalog + Signature Marquee + Handbook -->
+      <section id="san-pham" class="sec-white" style="border-top: 1px solid var(--divider)">
+        <h2 class="h-display h-section" style="margin-bottom: 12px">Danh mục sản phẩm Nutrilite™</h2>
+        <p style="margin: 0 0 28px; max-width: 40em; color: var(--ink-muted)">
+          Mức giá hiển thị là giá bán lẻ khuyến nghị từ Amway Việt Nam. Bấm “Chi tiết” để xem thành phần &amp; cách dùng từng sản phẩm.
+        </p>
+
+        <div class="pill-row" id="category-pills" role="group" aria-label="Lọc theo nhóm sản phẩm"></div>
+
+        <div class="catalog-toolbar">
+          <label class="search-box" aria-label="Tìm nhanh sản phẩm">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M21 21l-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="catalog-search" placeholder="Tìm tên sản phẩm, công dụng (VD: gan, xương khớp, C)…" autocomplete="off">
+          </label>
+
+          <select id="catalog-sort" class="sort-select" aria-label="Sắp xếp sản phẩm">
+            <option value="featured">Sắp xếp: Nổi bật nhất</option>
+            <option value="price-asc">Giá: Thấp đến cao</option>
+            <option value="price-desc">Giá: Cao đến thấp</option>
+          </select>
+        </div>
+
+        <div class="product-grid" id="product-grid"></div>
+        <p id="catalog-empty" hidden style="padding: 32px; text-align: center; border: 1px dashed var(--divider); border-radius: 14px; color: var(--ink-muted)">
+          Không tìm thấy sản phẩm khớp với từ khóa. Bạn thử xóa bộ lọc hoặc nhắn Ngọc Linh tư vấn nhé.
+        </p>
+
+        <!-- Dual-Row Interactive Marquee -->
+        <div class="marquee-band">
+          <p style="margin: 0 0 18px; font-size: 18px; color: var(--ink-muted)">
+            Bấm vào tên sản phẩm bên dưới để xem nhanh thành phần &amp; hướng dẫn sử dụng:
+          </p>
+          <div class="mq" id="product-marquee"></div>
+        </div>
+
+        <!-- Editorial Handbook Box (modeled on Sheet nhạc Mây soạn) -->
+        <div class="handbook-box">
+          <div class="handbook-thumb" aria-hidden="true">
+            <img src="assets/images/acerola-vitamin.jpg" alt="">
+          </div>
+          <div style="flex: 1 1 260px; min-width: 0">
+            <h3 class="h-display" style="margin: 0; font-size: clamp(24px, 2.5vw, 32px); line-height: 1.2">
+              Cẩm nang phối hợp dinh dưỡng <em style="font-weight: 500; color: var(--accent-deep)">Ngọc Linh soạn</em>
+            </h3>
+            <p style="margin: 8px 0 0; font-size: 18px; color: var(--ink-muted)">
+              Vitamin nào uống buổi sáng? Omega-3 và Vitamin E nên uống sau bữa nào để hấp thu gấp đôi? Xem bảng gợi ý chia khung giờ Sáng – Trưa – Tối.
+            </p>
+          </div>
+          <button type="button" class="btn-pill btn-pill--accent press" id="open-handbook-btn">Xem cẩm nang uống đúng giờ</button>
+        </div>
+      </section>
+
+      <!-- Section 5: Personal Brand Story (#ve-ngoc-linh) -->
+      <section id="ve-ngoc-linh" class="sec-stone">
+        <div class="about-grid">
+          <div style="display: flex; flex-direction: column; gap: 18px">
+            <h2 class="h-display h-section">Chào bạn, mình là Ngọc Linh!</h2>
+            <p style="margin: 0">
+              Là người sáng lập <strong>Ngọc Linh Health&amp;Beauty</strong>, mình tin rằng vẻ đẹp rạng rỡ nhất luôn bắt đầu từ một cơ thể đủ chất, giấc ngủ sâu và hệ tiêu hóa nhẹ nhàng.
+            </p>
+            <p style="margin: 0">
+              Từng gặp tình trạng mệt mỏi văn phòng, da xỉn màu vì ăn uống qua loa, mình bén duyên với triết lý dinh dưỡng từ thực vật hữu cơ của <strong>Nutrilite™</strong>. Từ trải nghiệm thay đổi sức khỏe của chính bản thân và gia đình, Ngọc Linh xây dựng trang web nhỏ này để chia sẻ sản phẩm chính hãng minh bạch và đồng hành tư vấn 1-1 thật tâm cho từng khách hàng.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px">
+              <a href="#tu-van" class="btn-pill btn-pill--accent press">Nhắn Ngọc Linh tư vấn</a>
+              <a href="#san-pham" class="btn-pill press">Khám phá sản phẩm</a>
+            </div>
+          </div>
+
+          <img
+            class="about-arch"
+            src="assets/images/about-ngoc-linh.jpg"
+            alt="Ngọc Linh bên bàn trà thảo mộc và thực phẩm bảo vệ sức khỏe Nutrilite"
+            width="900"
+            height="1200"
+            loading="lazy"
+          >
+        </div>
+
+        <!-- Customer Quotes -->
+        <div id="khach-hang-noi" class="quote-grid" aria-label="Cảm nhận của khách hàng">
+          <figure class="quote-card">
+            <blockquote>“Chị uống đều Protein với Vitamin C theo lịch Linh dặn được 2 tháng, sáng dậy người nhẹ hẳn, da cũng sáng mịn hơn trước.”</blockquote>
+            <figcaption>Chị Minh Thư · Nhân viên văn phòng, TP.HCM</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>“Mua Cal Mag D và Glucosamine cho bố mẹ ở quê, Linh hướng dẫn kỹ giờ uống từng viên nên các cụ nhớ uống rất đều.”</blockquote>
+            <figcaption>Anh Hoàng Nam · Kỹ sư phần mềm, Hà Nội</figcaption>
+          </figure>
+          <figure class="quote-card">
+            <blockquote>“Mình thích BodyKey vị Trà Sữa với Sô Cô La vì uống no lâu mà không bị mệt như hồi tự nhịn ăn tối.”</blockquote>
+            <figcaption>Bạn Thanh Thảo · Thiết kế đồ họa, Đà Nẵng</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Section 6: Trust & Community Tilt Cards -->
+      <section id="cong-dong" class="sec-cream">
+        <div style="max-width: 42em; margin-bottom: 40px">
+          <h2 class="h-display h-section" style="margin-bottom: 14px">An tâm chọn đúng, dùng đủ mỗi ngày</h2>
+          <p style="margin: 0; color: var(--ink-muted)">
+            Ngọc Linh Health&amp;Beauty cam kết minh bạch nguồn gốc, giá bán lẻ khuyến nghị rõ ràng và đồng hành trọn quá trình bạn sử dụng.
+          </p>
+        </div>
+
+        <div class="tilt-grid">
+          <a href="#san-pham" class="tilt-card tilt" style="transform: rotate(-2deg)">
+            <span class="tilt-num">100%</span>
+            <strong>Chính hãng Amway VN</strong>
+            <span style="font-size: 17px; color: var(--ink-muted)">Nguyên seal, date mới, hỗ trợ kiểm tra thông tin sản phẩm minh bạch.</span>
+          </a>
+          <a href="#san-pham" class="tilt-card tilt" style="transform: rotate(2deg)">
+            <span class="tilt-num">23+</span>
+            <strong>Sản phẩm chọn lọc</strong>
+            <span style="font-size: 17px; color: var(--ink-muted)">Đầy đủ nhóm Nutrilite thiết yếu, BodyKey, xương khớp, tim mạch &amp; gan.</span>
+          </a>
+          <a href="#tu-van" class="tilt-card tilt" style="transform: rotate(-1.5deg)">
+            <span class="tilt-num">1-1</span>
+            <strong>Tư vấn cá nhân hóa</strong>
+            <span style="font-size: 17px; color: var(--ink-muted)">Thiết kế thực đơn &amp; lịch uống Sáng–Trưa–Tối vừa với ngân sách của bạn.</span>
+          </a>
+          <a href="#hoi-dap" class="tilt-card tilt" style="transform: rotate(2.5deg)">
+            <span class="tilt-num">48h</span>
+            <strong>Giao hàng nhanh chóng</strong>
+            <span style="font-size: 17px; color: var(--ink-muted)">Miễn phí giao hàng toàn quốc với đơn từ 1.500.000₫, hỗ trợ COD.</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Section 7: 3 Wellness Journal Articles -->
+      <section id="chia-se" class="sec-white">
+        <div style="display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: flex-end; justify-content: space-between; margin-bottom: 36px">
+          <h2 class="h-display h-section" style="max-width: 14em">Ba bài chia sẻ mới từ Ngọc Linh</h2>
+          <a href="#tu-van" style="font-weight: 600; padding: 8px 0">Đặt câu hỏi riêng cho Linh ›</a>
+        </div>
+
+        <div class="journal-grid" id="journal-grid"></div>
+      </section>
+
+      <!-- Section 8: FAQ Accordion -->
+      <section id="hoi-dap" class="sec-cream faq-grid">
+        <div>
+          <h2 class="h-display h-section">Câu hỏi hay gặp</h2>
+          <p style="margin: 16px 0 0; max-width: 24em; color: var(--ink-muted)">
+            Những băn khoăn thường gặp nhất về nguồn gốc sản phẩm, cách chọn lộ trình và giao nhận tại Ngọc Linh Health&amp;Beauty.
+          </p>
+        </div>
+
+        <div id="faq-list"></div>
+      </section>
+
+      <!-- Section 9: Final CTA & Netlify Consultation Form -->
+      <section id="tu-van" class="sec-stone cta-grid">
+        <div style="display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
+          <h2 class="h-display h-section">Bắt đầu chăm sóc cơ thể từ hôm nay.</h2>
+          <p style="margin: 0; max-width: 28em">
+            Bạn đã chọn được sản phẩm ưng ý? Mở giỏ hàng để đặt ngay, hoặc để lại lời nhắn bên cạnh để Ngọc Linh tư vấn lộ trình phù hợp nhất.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px">
+            <button type="button" class="btn-pill btn-pill--accent btn-pill--lg press" id="cta-open-cart-btn">Mở giỏ hàng &amp; đặt mua</button>
+            <a href="#san-pham" class="btn-pill btn-pill--lg press">Xem lại danh mục</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="h-display h-card" style="margin: 0 0 8px">Nhận tư vấn lộ trình miễn phí</h3>
+          <p style="margin: 0 0 20px; color: var(--ink-muted)">
+            Điền thông tin ngắn bên dưới, Ngọc Linh sẽ phản hồi trong ngày với lịch dùng gợi ý và báo giá chi tiết.
+          </p>
+
+          <form
+            id="consult-form"
+            name="tu-van-dinh-duong"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            style="display: flex; flex-direction: column; gap: 12px"
+          >
+            <input type="hidden" name="form-name" value="tu-van-dinh-duong">
+            <p class="sr-only"><label>Không điền ô này: <input name="bot-field"></label></p>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px">
+              <input class="form-field form-field--pill" type="text" name="ho_ten" required placeholder="Họ và tên của bạn">
+              <input class="form-field form-field--pill" type="tel" name="so_dien_thoai" required placeholder="Số điện thoại / Zalo">
+            </div>
+
+            <select class="form-field form-field--pill" name="muc_tieu" aria-label="Mục tiêu quan tâm">
+              <option value="Nền tảng sức khỏe hằng ngày">Mục tiêu: Nền tảng sức khỏe hằng ngày</option>
+              <option value="Sáng da & tăng sức đề kháng">Mục tiêu: Sáng da &amp; tăng sức đề kháng</option>
+              <option value="Quản lý cân nặng BodyKey">Mục tiêu: Quản lý cân nặng BodyKey</option>
+              <option value="Xương khớp & tim mạch cho gia đình">Mục tiêu: Xương khớp &amp; tim mạch cho gia đình</option>
+              <option value="Tiêu hóa & bảo vệ gan">Mục tiêu: Tiêu hóa &amp; bảo vệ gan</option>
+            </select>
+
+            <textarea class="form-field" name="ghi_chu" rows="2" placeholder="Độ tuổi, thói quen ăn uống hoặc sản phẩm bạn đang quan tâm (không bắt buộc)..."></textarea>
+
+            <button type="submit" class="btn-pill btn-pill--ink btn-pill--lg press" style="align-self: flex-start">Gửi yêu cầu tư vấn</button>
+          </form>
+
+          <div id="consult-success" hidden class="rise" role="status" style="display: flex; gap: 16px; align-items: center; background: var(--bg-white); border: 1px solid var(--ink); border-radius: 14px; padding: 22px; margin-top: 14px">
+            <span class="check-icon" aria-hidden="true">✓</span>
+            <div>
+              <div class="h-display" style="font-size: 24px; font-weight: 600">Cảm ơn bạn đã tin tưởng Ngọc Linh!</div>
+              <div style="font-size: 17px; color: var(--ink-muted)">Yêu cầu tư vấn của bạn đã được ghi nhận. Ngọc Linh sẽ liên hệ qua Zalo/SĐT sớm nhất.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="foot">
+      <div class="foot-nav">
+        <a href="#dau-trang" class="barlogo">
+          <span class="barlogo-text">
+            <span class="barlogo-name">Ngọc Linh Health&amp;Beauty</span>
+            <span style="font-size: 15px; color: var(--ink-muted)">Dinh dưỡng chủ động · Sống khỏe mỗi ngày</span>
+          </span>
+        </a>
+
+        <div class="foot-links">
+          <a href="#chon-nhu-cau">Gợi ý lộ trình</a>
+          <a href="#lo-trinh">Lộ trình 4 bước</a>
+          <a href="#san-pham">Sản phẩm Nutrilite</a>
+          <a href="#ve-ngoc-linh">Về Ngọc Linh</a>
+          <a href="#tu-van">Liên hệ tư vấn</a>
+        </div>
+      </div>
+
+      <div class="foot-disclaimer">
+        <strong>Lưu ý sức khỏe:</strong> Các sản phẩm Nutrilite™ là thực phẩm bảo vệ sức khỏe và BodyKey by Nutrilite là thực phẩm dùng cho chế độ ăn đặc biệt — không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Giá bán hiển thị theo mức giá bán lẻ khuyến nghị tham khảo từ Amway Việt Nam.
+      </div>
+
+      <div class="foot-meta">
+        <span>© 2026 Ngọc Linh Health&amp;Beauty · Tất cả quyền được bảo lưu.</span>
+        <span>Email hỗ trợ: lienhe@ngoclinhhealthbeauty.vn</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Product Detail Modal -->
+  <dialog id="product-dialog" class="nl-dialog" aria-labelledby="pd-title">
+    <div class="dialog-head">
+      <strong style="font-family: var(--font-display); font-size: 20px">Chi tiết sản phẩm</strong>
+      <button type="button" class="dialog-close" data-close-dialog="product-dialog">Đóng</button>
+    </div>
+    <div class="dialog-body" id="product-dialog-body"></div>
+  </dialog>
+
+  <!-- Search Modal -->
+  <dialog id="search-dialog" class="nl-dialog" aria-label="Tìm sản phẩm Nutrilite">
+    <div class="dialog-head">
+      <input
+        type="search"
+        id="modal-search-input"
+        placeholder="Gõ tên sản phẩm hoặc nhu cầu (VD: Omega-3, Protein, Gan, BodyKey)…"
+        style="flex: 1; border: 0; outline: none; font-size: 19px; background: transparent"
+        autocomplete="off"
+      >
+      <button type="button" class="dialog-close" data-close-dialog="search-dialog">Đóng</button>
+    </div>
+    <div class="dialog-body" id="modal-search-results"></div>
+  </dialog>
+
+  <!-- Handbook & Article Modal -->
+  <dialog id="info-dialog" class="nl-dialog" aria-labelledby="info-dialog-title">
+    <div class="dialog-head">
+      <strong id="info-dialog-title" style="font-family: var(--font-display); font-size: 20px">Cẩm nang</strong>
+      <button type="button" class="dialog-close" data-close-dialog="info-dialog">Đóng</button>
+    </div>
+    <div class="dialog-body" id="info-dialog-body"></div>
+  </dialog>
+
+  <!-- Slide-over Cart & Netlify Checkout Drawer -->
+  <div class="cart-drawer" id="cart-drawer" hidden>
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="dialog-head">
+        <strong id="cart-drawer-title" style="font-family: var(--font-display); font-size: 22px">Giỏ hàng của bạn</strong>
+        <button type="button" class="dialog-close" id="close-cart-btn">Đóng</button>
+      </div>
+
+      <div id="shipping-bar" style="padding: 12px 24px; background: var(--accent-sage); border-bottom: 1px solid var(--divider); font-size: 16px"></div>
+
+      <div class="cart-items" id="cart-items-list"></div>
+
+      <div id="cart-footer" style="padding: 18px 24px 24px; background: var(--bg-white); border-top: 1px solid var(--divider)">
+        <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px">
+          <span style="font-size: 18px; font-weight: 600">Tạm tính</span>
+          <span id="cart-subtotal" class="h-display" style="font-size: 28px; font-weight: 700">0₫</span>
+        </div>
+
+        <form id="checkout-form" name="dat-hang-ngoc-linh" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display: flex; flex-direction: column; gap: 10px">
+          <input type="hidden" name="form-name" value="dat-hang-ngoc-linh">
+          <input type="hidden" name="chi_tiet_don_hang" id="order-summary-input" value="">
+          <p class="sr-only"><label>Bot field: <input name="bot-field"></label></p>
+
+          <input class="form-field" type="text" name="khach_hang" required placeholder="Họ và tên người nhận" style="min-height: 44px; padding: 8px 14px; font-size: 16px">
+          <input class="form-field" type="tel" name="dien_thoai" required placeholder="Số điện thoại / Zalo nhận hàng" style="min-height: 44px; padding: 8px 14px; font-size: 16px">
+          <input class="form-field" type="text" name="dia_chi" required placeholder="Địa chỉ giao hàng" style="min-height: 44px; padding: 8px 14px; font-size: 16px">
+          <select class="form-field" name="thanh_toan" style="min-height: 44px; padding: 8px 14px; font-size: 16px">
+            <option value="COD - Thanh toán khi nhận hàng">Thanh toán khi nhận hàng (COD)</option>
+            <option value="Chuyển khoản ngân hàng">Chuyển khoản ngân hàng</option>
+          </select>
+
+          <button type="submit" class="btn-pill btn-pill--accent press" style="width: 100%; margin-top: 4px">Xác nhận đặt hàng</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
